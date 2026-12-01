@@ -1,0 +1,32 @@
+/* ==========================================================================
+   CSS Variables (Design Tokens)
+   - 피그마 디자인 토큰 및 섹션/프로젝트별 폰트 변수 정의
+   ========================================================================== */
+
+:root {
+  /* Colors (Figma Design Tokens) */
+  --color-brown-900: #34312d;
+  --color-surface-grey-100: #edede9;
+  --color-surface-mint-bg: #c7dad8;
+  --color-hero-fallback: #ebeee8;
+
+  /* Typography - Fallback & Base */
+  --font-fallback: 'Pretendard Variable', Pretendard, -apple-system, BlinkMacSystemFont,
+    system-ui, Roboto, 'Helvetica Neue', 'Segoe UI', 'Apple SD Gothic Neo',
+    'Noto Sans KR', 'Malgun Gothic', sans-serif;
+  --font-base: var(--font-fallback);
+
+  /* Typography - Main Page Fonts (Sections 1~4) */
+  --font-serif: 'Noto Serif', var(--font-fallback);
+  --font-serif-display: 'Noto Serif Display', 'Noto Serif', var(--font-fallback);
+  --font-serif-kr: 'Noto Serif KR', var(--font-fallback);
+
+  /* Typography - Section / Project Overrides */
+  --font-home-hero: var(--font-serif);
+  --font-home-about: var(--font-serif-kr);
+  --font-home-index: var(--font-serif-display);
+  --font-home-contact: var(--font-serif);
+  --font-project-01: var(--font-fallback);
+  --font-project-02: var(--font-fallback);
+  --font-project-03: var(--font-fallback);
+}

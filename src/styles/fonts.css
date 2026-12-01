@@ -1,0 +1,22 @@
+/* ==========================================================================
+   Fonts
+   - 기본 Fallback 폰트: Pretendard Variable (CDN)
+   - 메인(1~4페이지) 사용 폰트: Noto Serif, Noto Serif Display, Noto Serif KR (Google Fonts CDN)
+   - 추후 로컬 폰트 파일은 public/fonts/에 보관하고 '/fonts/파일명.woff2' 경로로 연결합니다.
+   ========================================================================== */
+
+/* 1. 기본 Fallback 폰트 (Pretendard CDN) */
+@import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css');
+
+/* 2. 메인 페이지(1~4페이지) 웹폰트 (Google Fonts CDN) */
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;700;800;900&family=Noto+Serif+Display:wght@700;900&family=Noto+Serif+KR:wght@300;400;500;600;700&display=swap');
+
+/* 3. 로컬 폰트 @font-face 선언 영역 (public/fonts/ 사용 시 추가)
+@font-face {
+  font-family: 'CustomProjectFont';
+  src: url('/fonts/CustomProjectFont-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+*/
