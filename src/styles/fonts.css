@@ -11,6 +11,9 @@
 /* 2. 메인(1~4페이지) 및 프로젝트 01 웹폰트 (Google Fonts CDN) */
 @import url('https://fonts.googleapis.com/css2?family=Noto+Serif:wght@300;400;600;700;800;900&family=Noto+Serif+Display:wght@700;900&family=Noto+Serif+KR:wght@300;400;500;600;700;900&display=swap');
 
+/* 3. 프로젝트 02 웹폰트 (Google Fonts CDN: Space Grotesk, Inter) */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
 /* 3. 로컬 폰트 @font-face 선언 영역 (public/fonts/ 사용 시 추가)
 @font-face {
   font-family: 'CustomProjectFont';
