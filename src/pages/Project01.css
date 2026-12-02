@@ -24,6 +24,7 @@
   position: relative;
   width: 100%;
   min-height: calc(1080 * var(--px));
+  scroll-margin-top: var(--project-nav-height, 56px);
   background-color: var(--color-surface-grey-100);
   overflow: hidden;
   display: flex;
@@ -101,6 +102,10 @@
    Page 5: P1_01_Cover
    ========================================================================== */
 
+.p1-cover .p1-header {
+  top: calc(var(--project-nav-height, 56px) + clamp(14px, calc(20 * var(--px)), 24px));
+}
+
 .p1-cover__layout {
   position: relative;
   z-index: 1;
@@ -109,8 +114,8 @@
   justify-content: space-between;
   width: 100%;
   flex: 1;
-  padding: calc(165 * var(--px)) calc(120 * var(--px)) calc(72 * var(--px))
-    calc(41 * var(--px));
+  padding: max(calc(var(--project-nav-height, 56px) + 64px), calc(165 * var(--px)))
+    calc(120 * var(--px)) calc(72 * var(--px)) calc(41 * var(--px));
   gap: calc(24 * var(--px));
 }
 
@@ -181,12 +186,18 @@
   line-height: 1.25;
   color: var(--color-brown-900);
   cursor: pointer;
-  transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+  transition: all 0.3s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 .p1-cover__link-btn:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 8px 18px rgba(52, 49, 45, 0.12);
+  transform: translateY(-3px);
+  box-shadow:
+    0 12px 24px rgba(52, 49, 45, 0.14),
+    0 4px 8px rgba(52, 49, 45, 0.06);
+}
+
+.p1-cover__link-btn:active {
+  transform: translateY(-1px) scale(0.98);
 }
 
 .p1-cover__link-btn:focus-visible {
@@ -382,6 +393,12 @@
   border-radius: clamp(36px, calc(80 * var(--px)), 80px)
     clamp(36px, calc(80 * var(--px)), 80px) 0 0;
   overflow: hidden;
+  transition: all 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.p1-pain__card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 28px rgba(52, 49, 45, 0.12);
 }
 
 .p1-pain__card-text {
@@ -593,6 +610,12 @@
   line-height: 1.55;
   color: var(--color-brown-900);
   text-wrap: pretty;
+  transition: all 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.p1-persona__block-box:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 24px rgba(52, 49, 45, 0.12);
 }
 
 .p1-persona__block-box strong {
@@ -791,7 +814,7 @@
 
   .p1-cover__layout {
     flex-direction: column;
-    padding: 96px 24px 56px;
+    padding: calc(var(--project-nav-height, 48px) + 72px) 24px 56px;
     gap: 36px;
   }
 
@@ -902,6 +925,12 @@
   flex-direction: column;
   color: var(--color-brown-900);
   overflow: hidden;
+  transition: all 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.p1-ds__card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 32px rgba(52, 49, 45, 0.12);
 }
 
 .p1-ds__card-title {
@@ -1997,6 +2026,12 @@
   position: relative;
   aspect-ratio: 460 / 691;
   overflow: hidden;
+  transition: all 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.p1-vibe__card:hover {
+  transform: translateY(-5px);
+  filter: drop-shadow(0 14px 24px rgba(52, 49, 45, 0.14));
 }
 
 .p1-vibe__scroll-bg {
@@ -2110,6 +2145,12 @@
   border-radius: clamp(18px, calc(30 * var(--px)), 30px);
   overflow: hidden;
   background-color: #ffffff;
+  transition: all 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.p1-result__card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 32px rgba(52, 49, 45, 0.14);
 }
 
 .p1-result__card-bg {
@@ -2422,5 +2463,16 @@
 
   .p1-promo__video-frame {
     max-width: 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .p1-cover__link-btn,
+  .p1-pain__card,
+  .p1-persona__block-box,
+  .p1-ds__card,
+  .p1-vibe__card,
+  .p1-result__card {
+    transition: none;
   }
 }

@@ -36,17 +36,22 @@ function P2Page23Design() {
       <div className="p2-design__canvas">
         <div className="p2-design__wave-wrap">
           <div className="p2-design__wave-inner">
-            <img
-              src="/images/project02/p2-04-wave-banner.png"
-              alt="BYUL 완성된 랜딩 페이지 전체 화면 구성"
-              className="p2-design__wave-img"
-            />
-            <div className="p2-design__cursor" aria-hidden="true">
-              <img
-                src="/images/project02/p2-04-cursor.png"
-                alt=""
-                className="p2-design__cursor-img"
-              />
+            <div className="p2-design__wave-stage">
+              <div className="p2-design__wave-motion">
+                <img
+                  src="/images/project02/p2-04-wave-banner.png"
+                  alt="BYUL 완성된 랜딩 페이지 전체 화면 구성"
+                  className="p2-design__wave-img"
+                />
+                <div className="p2-design__wave-sheen" aria-hidden="true" />
+                <div className="p2-design__cursor" aria-hidden="true">
+                  <img
+                    src="/images/project02/p2-04-cursor.png"
+                    alt=""
+                    className="p2-design__cursor-img"
+                  />
+                </div>
+              </div>
             </div>
           </div>
         </div>

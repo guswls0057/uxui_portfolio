@@ -75,4 +75,7 @@
   --font-project-01: var(--font-serif-kr);
   --font-project-02: var(--font-fallback);
   --font-project-03: var(--font-ibm-plex-kr);
+
+  /* Layout Tokens */
+  --project-nav-height: clamp(48px, 3.4vw, 56px);
 }

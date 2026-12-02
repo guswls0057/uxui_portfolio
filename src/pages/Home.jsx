@@ -1,8 +1,11 @@
+import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import VideoPlayer from '../components/VideoPlayer';
 import './Home.css';
 
 function Home() {
+  const [activeIndex, setActiveIndex] = useState(null);
+
   return (
     <main className="home-page">
       {/* Section 1: Main_01_Hero (Page 1) */}
@@ -202,7 +205,11 @@ function Home() {
         </div>
 
         {/* Layer 2: 동적 비율 조정이 가능한 CSS Grid 격자 레이어 */}
-        <div className="home-index__grid">
+        <div
+          className="home-index__grid"
+          data-active={activeIndex ?? undefined}
+          onMouseLeave={() => setActiveIndex(null)}
+        >
           {/* Row 1 */}
           <div className="home-index__cell home-index__cell--br home-index__cell--bb home-index__block-01">
             <h2 className="home-index__heading">
@@ -221,7 +228,14 @@ function Home() {
           />
           <Link
             to="/project/02"
-            className="home-index__cell home-index__cell--bb home-index__project-btn home-index__project-btn--02"
+            className={`home-index__cell home-index__cell--bb home-index__project-btn home-index__project-btn--02${
+              activeIndex === '02' ? ' home-index__project-btn--active' : ''
+            }`}
+            onMouseEnter={() => setActiveIndex('02')}
+            onMouseLeave={() => setActiveIndex((prev) => (prev === '02' ? null : prev))}
+            onFocus={() => setActiveIndex('02')}
+            onBlur={() => setActiveIndex((prev) => (prev === '02' ? null : prev))}
+            onMouseDown={() => setActiveIndex('02')}
           >
             <span className="home-index__project-code">PROJECT - 02</span>
             <span className="home-index__project-name">
@@ -240,7 +254,14 @@ function Home() {
           />
           <Link
             to="/project/01"
-            className="home-index__cell home-index__cell--br home-index__cell--bb home-index__project-btn home-index__project-btn--01"
+            className={`home-index__cell home-index__cell--br home-index__cell--bb home-index__project-btn home-index__project-btn--01${
+              activeIndex === '01' ? ' home-index__project-btn--active' : ''
+            }`}
+            onMouseEnter={() => setActiveIndex('01')}
+            onMouseLeave={() => setActiveIndex((prev) => (prev === '01' ? null : prev))}
+            onFocus={() => setActiveIndex('01')}
+            onBlur={() => setActiveIndex((prev) => (prev === '01' ? null : prev))}
+            onMouseDown={() => setActiveIndex('01')}
           >
             <span className="home-index__project-code">PROJECT - 01</span>
             <span className="home-index__project-name">
@@ -271,7 +292,14 @@ function Home() {
           />
           <Link
             to="/project/03"
-            className="home-index__cell home-index__cell--bb home-index__project-btn home-index__project-btn--03"
+            className={`home-index__cell home-index__cell--bb home-index__project-btn home-index__project-btn--03${
+              activeIndex === '03' ? ' home-index__project-btn--active' : ''
+            }`}
+            onMouseEnter={() => setActiveIndex('03')}
+            onMouseLeave={() => setActiveIndex((prev) => (prev === '03' ? null : prev))}
+            onFocus={() => setActiveIndex('03')}
+            onBlur={() => setActiveIndex((prev) => (prev === '03' ? null : prev))}
+            onMouseDown={() => setActiveIndex('03')}
           >
             <span className="home-index__project-code">PROJECT - 03</span>
             <span className="home-index__project-name">사용자 맞춤 AI 대시보드</span>

@@ -1,4 +1,5 @@
 import { BrowserRouter, Navigate, Route, Routes } from 'react-router-dom';
+import ProjectNav from './components/ProjectNav';
 import ScrollToTop from './components/ScrollToTop';
 import Home from './pages/Home';
 import Project01 from './pages/Project01';
@@ -9,6 +10,7 @@ function App() {
   return (
     <BrowserRouter>
       <ScrollToTop />
+      <ProjectNav />
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/project/01" element={<Project01 />} />

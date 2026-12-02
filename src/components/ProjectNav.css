@@ -1,0 +1,152 @@
+/* ==========================================================================
+   Project Fixed Top Navigation Bar
+   - 프로젝트 상세 페이지(/project/01 ~ 03) 상단에 고정 노출
+   ========================================================================== */
+
+.project-nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: var(--project-nav-height, clamp(48px, 3.4vw, 56px));
+  z-index: 100;
+  background: rgba(255, 255, 255, 0.55);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+}
+
+.project-nav__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  height: 100%;
+  padding-inline: clamp(20px, 2.3vw, 44px);
+}
+
+.project-nav__logo {
+  font-family: var(--font-serif);
+  font-weight: 700;
+  font-size: clamp(0.95rem, 1.05vw, 1.15rem);
+  letter-spacing: 0.08em;
+  color: var(--color-brown-900);
+  opacity: 0.82;
+  line-height: 1;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.project-nav__logo:hover {
+  opacity: 1;
+}
+
+.project-nav__logo:active {
+  transform: translateY(-1px) scale(0.98);
+}
+
+.project-nav__logo:focus-visible {
+  outline: 2px solid var(--color-brown-900);
+  outline-offset: 4px;
+  border-radius: 4px;
+}
+
+.project-nav__menu {
+  display: flex;
+  align-items: center;
+  height: 100%;
+  gap: clamp(16px, 2vw, 32px);
+}
+
+.project-nav__item {
+  height: 100%;
+  display: flex;
+  align-items: center;
+}
+
+.project-nav__link {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  min-width: 36px;
+  padding-inline: 6px;
+  font-family: var(--font-outfit);
+  font-weight: 400;
+  font-size: clamp(0.875rem, 0.95vw, 1rem);
+  letter-spacing: 0.04em;
+  font-variant-numeric: tabular-nums;
+  color: rgba(52, 49, 45, 0.52);
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.project-nav__link:hover {
+  color: rgba(52, 49, 45, 0.9);
+}
+
+.project-nav__link:active {
+  transform: translateY(-1px) scale(0.98);
+}
+
+.project-nav__link:focus-visible {
+  outline: 2px solid var(--nav-accent, var(--color-brown-900));
+  outline-offset: -4px;
+  border-radius: 6px;
+}
+
+.project-nav__link::after {
+  content: '';
+  position: absolute;
+  left: 2px;
+  right: 2px;
+  bottom: 0;
+  height: 2px;
+  border-radius: 999px;
+  background-color: rgba(52, 49, 45, 0.28);
+  transform: scaleX(0);
+  opacity: 0;
+  transition: all 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.project-nav__link:hover::after {
+  transform: scaleX(0.65);
+  opacity: 1;
+}
+
+.project-nav__link--p01 {
+  --nav-accent: var(--color-p1-green-700);
+}
+
+.project-nav__link--p02 {
+  --nav-accent: var(--color-p2-pink-500);
+}
+
+.project-nav__link--p03 {
+  --nav-accent: #0e85c2;
+}
+
+.project-nav__link--active {
+  font-weight: 700;
+  color: var(--nav-accent);
+}
+
+.project-nav__link--active:hover {
+  color: var(--nav-accent);
+}
+
+.project-nav__link--active::after,
+.project-nav__link--active:hover::after {
+  background-color: var(--nav-accent);
+  transform: scaleX(1);
+  opacity: 1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .project-nav__logo,
+  .project-nav__link,
+  .project-nav__link::after {
+    transition: none;
+  }
+}

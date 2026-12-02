@@ -34,48 +34,50 @@ function P3Page27Cover() {
       <P3MeshBackdrop variant="cover" />
       <P3SectionHeader variant="cover" />
 
-      <div className="p3-cover__info">
-        <div className="p3-cover__main">
-          <div className="p3-cover__title-group">
-            <h1 id="p3-cover-title" className="p3-cover__title">
-              Daily Focus Dashboard
-            </h1>
-            <p className="p3-cover__subtitle">
-              사용자의 아침을 여는 빠르고 직관적인 개인화 화면 구축
-            </p>
-          </div>
-
-          <div className="p3-cover__links">
-            {PROJECT_LINKS.map((item) => (
-              <a
-                key={item.label}
-                href={item.href}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="p3-glass p3-cover__link-btn"
-              >
-                {item.label}
-              </a>
-            ))}
-          </div>
-        </div>
-
-        <dl className="p3-cover__meta">
-          {PROJECT_META.map((item) => (
-            <div key={item.label} className="p3-cover__meta-row">
-              <dt className="p3-cover__meta-label">{item.label}</dt>
-              <dd
-                className={
-                  item.isEnglish
-                    ? 'p3-cover__meta-value p3-cover__meta-value--en'
-                    : 'p3-cover__meta-value'
-                }
-              >
-                {item.value}
-              </dd>
+      <div className="p3-cover__layout">
+        <div className="p3-cover__info">
+          <div className="p3-cover__main">
+            <div className="p3-cover__title-group">
+              <h1 id="p3-cover-title" className="p3-cover__title">
+                Daily Focus Dashboard
+              </h1>
+              <p className="p3-cover__subtitle">
+                사용자의 아침을 여는 빠르고 직관적인 개인화 화면 구축
+              </p>
             </div>
-          ))}
-        </dl>
+
+            <div className="p3-cover__links">
+              {PROJECT_LINKS.map((item) => (
+                <a
+                  key={item.label}
+                  href={item.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="p3-glass p3-cover__link-btn"
+                >
+                  {item.label}
+                </a>
+              ))}
+            </div>
+          </div>
+
+          <dl className="p3-cover__meta">
+            {PROJECT_META.map((item) => (
+              <div key={item.label} className="p3-cover__meta-row">
+                <dt className="p3-cover__meta-label">{item.label}</dt>
+                <dd
+                  className={
+                    item.isEnglish
+                      ? 'p3-cover__meta-value p3-cover__meta-value--en'
+                      : 'p3-cover__meta-value'
+                  }
+                >
+                  {item.value}
+                </dd>
+              </div>
+            ))}
+          </dl>
+        </div>
       </div>
 
       <div className="p3-cover__media">
