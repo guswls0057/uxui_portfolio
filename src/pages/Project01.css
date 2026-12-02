@@ -393,12 +393,6 @@
   border-radius: clamp(36px, calc(80 * var(--px)), 80px)
     clamp(36px, calc(80 * var(--px)), 80px) 0 0;
   overflow: hidden;
-  transition: all 0.3s cubic-bezier(0.22, 1, 0.36, 1);
-}
-
-.p1-pain__card:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 14px 28px rgba(52, 49, 45, 0.12);
 }
 
 .p1-pain__card-text {
@@ -610,12 +604,6 @@
   line-height: 1.55;
   color: var(--color-brown-900);
   text-wrap: pretty;
-  transition: all 0.3s cubic-bezier(0.22, 1, 0.36, 1);
-}
-
-.p1-persona__block-box:hover {
-  transform: translateY(-3px);
-  box-shadow: 0 12px 24px rgba(52, 49, 45, 0.12);
 }
 
 .p1-persona__block-box strong {
@@ -925,12 +913,6 @@
   flex-direction: column;
   color: var(--color-brown-900);
   overflow: hidden;
-  transition: all 0.3s cubic-bezier(0.22, 1, 0.36, 1);
-}
-
-.p1-ds__card:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 16px 32px rgba(52, 49, 45, 0.12);
 }
 
 .p1-ds__card-title {
@@ -2468,9 +2450,6 @@
 
 @media (prefers-reduced-motion: reduce) {
   .p1-cover__link-btn,
-  .p1-pain__card,
-  .p1-persona__block-box,
-  .p1-ds__card,
   .p1-vibe__card,
   .p1-result__card {
     transition: none;

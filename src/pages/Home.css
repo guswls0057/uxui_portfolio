@@ -30,6 +30,21 @@
   overflow: hidden;
 }
 
+.home-hero__stage {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transform: scale(1);
+  transform-origin: center center;
+  transition: transform 3.8s cubic-bezier(0.42, 0, 0.22, 1);
+  will-change: transform;
+}
+
+.home-hero--curtain-closed .home-hero__stage {
+  transform: scale(1.015);
+  transition: none;
+}
+
 .home-hero__video {
   position: absolute;
   inset: 0;
@@ -685,6 +700,11 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
+  .home-hero__stage {
+    transition: none;
+    transform: none;
+  }
+
   .home-about__icon-box,
   .home-index__grid,
   .home-index__project-btn,

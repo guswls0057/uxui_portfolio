@@ -1,0 +1,66 @@
+/* ==========================================================================
+   Traditional Korean Hanji Sliding Doors Opening Intro
+   - public/images/changhoji.png 좌우 분할 + 실시간 한지 투명화 수평 미닫이
+   ========================================================================== */
+
+.curtain-intro {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.curtain-intro__door {
+  position: absolute;
+  top: 0;
+  width: 50%;
+  height: 100vh;
+  height: 100dvh;
+  overflow: hidden;
+  opacity: 1;
+  transform: translateX(0);
+  transition: transform 4s cubic-bezier(0.42, 0, 0.22, 1);
+  -webkit-backdrop-filter: blur(2.5px);
+  backdrop-filter: blur(2.5px);
+  will-change: transform;
+}
+
+.curtain-intro__door--left {
+  left: 0;
+  box-shadow: 10px 0 28px rgba(20, 12, 6, 0.28);
+}
+
+.curtain-intro__door--right {
+  right: 0;
+  box-shadow: -10px 0 28px rgba(20, 12, 6, 0.28);
+}
+
+.curtain-intro__canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.curtain-intro__canvas--left {
+  object-position: right center;
+}
+
+.curtain-intro__canvas--right {
+  object-position: left center;
+}
+
+.curtain-intro--opening .curtain-intro__door--left {
+  transform: translateX(-102%);
+}
+
+.curtain-intro--opening .curtain-intro__door--right {
+  transform: translateX(102%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .curtain-intro__door {
+    transition: none;
+  }
+}

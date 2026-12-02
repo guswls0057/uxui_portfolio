@@ -1,33 +1,48 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
+import CurtainIntro, { shouldPlayCurtain } from '../components/CurtainIntro';
 import VideoPlayer from '../components/VideoPlayer';
 import './Home.css';
 
 function Home() {
   const [activeIndex, setActiveIndex] = useState(null);
+  const [curtainPhase, setCurtainPhase] = useState(() =>
+    shouldPlayCurtain() ? 'closed' : 'done'
+  );
 
   return (
     <main className="home-page">
+      <CurtainIntro
+        onOpenStart={() => setCurtainPhase('opening')}
+        onComplete={() => setCurtainPhase('done')}
+      />
+
       {/* Section 1: Main_01_Hero (Page 1) */}
-      <section id="hero" className="home-section home-hero" aria-label="Hero">
-        <VideoPlayer
-          src="/videos/page01-hero.mp4"
-          className="home-hero__video"
-          autoPlay
-          muted
-          loop
-          playsInline
-        />
-        <div className="home-hero__content">
-          <div className="home-hero__title-group">
-            <h1 className="home-hero__title">ALIGN</h1>
-            <p className="home-hero__subtitle">
-              기획과 디자인의 기준을 지키면서 유연하게 합의점을 찾고,
-              <br />
-              AI 효율화로 확보한 시간으로 완성도 높은 화면을
-              <br />
-              구현하는 데 집중합니다.
-            </p>
+      <section
+        id="hero"
+        className={`home-section home-hero home-hero--curtain-${curtainPhase}`}
+        aria-label="Hero"
+      >
+        <div className="home-hero__stage">
+          <VideoPlayer
+            src="/videos/page01-hero.mp4"
+            className="home-hero__video"
+            autoPlay
+            muted
+            loop
+            playsInline
+          />
+          <div className="home-hero__content">
+            <div className="home-hero__title-group">
+              <h1 className="home-hero__title">ALIGN</h1>
+              <p className="home-hero__subtitle">
+                기획과 디자인의 기준을 지키면서 유연하게 합의점을 찾고,
+                <br />
+                AI 효율화로 확보한 시간으로 완성도 높은 화면을
+                <br />
+                구현하는 데 집중합니다.
+              </p>
+            </div>
           </div>
         </div>
       </section>
