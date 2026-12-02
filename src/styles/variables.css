@@ -29,6 +29,25 @@
   --color-p2-glass-light: rgba(255, 255, 255, 0.3);
   --color-p2-glass-dark: rgba(8, 8, 8, 0.1);
 
+  /* Colors (Project 03 Tokens) */
+  --color-p3-blue: #32b3ed;
+  --color-p3-pink: #f83ca0;
+  --color-p3-amber: #efb037;
+  --color-p3-purple: #c547ff;
+  --color-p3-black-500: #080808;
+  --color-p3-black-900: #000000;
+  --color-p3-white-100: #ffffff;
+  --color-p3-border-green: #9ea69f;
+  --color-p3-glass-bg: rgba(255, 255, 255, 0.3);
+  --color-p3-glass-border: rgba(255, 255, 255, 0.48);
+  --color-p3-glass-inset: rgba(255, 255, 255, 0.3);
+  --color-p3-frame-glow-blue: rgba(50, 179, 237, 0.2);
+  --color-p3-frame-glow-pink: rgba(248, 60, 160, 0.2);
+  --color-p3-frame-glow-amber: rgba(239, 176, 55, 0.26);
+  --color-p3-edge-blue: #5ccbff;
+  --color-p3-edge-pink: #ff74c2;
+  --color-p3-edge-peach: #ffd078;
+
   /* Typography - Fallback & Base */
   --font-fallback: 'Pretendard Variable', Pretendard, -apple-system, BlinkMacSystemFont,
     system-ui, Roboto, 'Helvetica Neue', 'Segoe UI', 'Apple SD Gothic Neo',
@@ -44,6 +63,10 @@
   --font-space-grotesk: 'Space Grotesk', var(--font-fallback);
   --font-inter: 'Inter', var(--font-fallback);
 
+  /* Typography - Project 03 Fonts */
+  --font-outfit: 'Outfit', var(--font-fallback);
+  --font-ibm-plex-kr: 'IBM Plex Sans KR', var(--font-fallback);
+
   /* Typography - Section / Project Overrides */
   --font-home-hero: var(--font-serif);
   --font-home-about: var(--font-serif-kr);
@@ -51,5 +74,5 @@
   --font-home-contact: var(--font-serif);
   --font-project-01: var(--font-serif-kr);
   --font-project-02: var(--font-fallback);
-  --font-project-03: var(--font-fallback);
+  --font-project-03: var(--font-ibm-plex-kr);
 }
