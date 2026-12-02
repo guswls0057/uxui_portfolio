@@ -78,19 +78,19 @@ function P3Page27Cover() {
             ))}
           </dl>
         </div>
-      </div>
 
-      <div className="p3-cover__media">
-        <div className="p3-cover__video-frame">
-          <VideoPlayer
-            src="/videos/page27-dashboard-cover.mp4"
-            className="p3-cover__video"
-            autoPlay
-            muted
-            loop
-            playsInline
-            aria-label="Daily Focus Dashboard 시연 영상"
-          />
+        <div className="p3-cover__media">
+          <div className="p3-cover__video-frame">
+            <VideoPlayer
+              src="/videos/page27-dashboard-cover.mp4"
+              className="p3-cover__video"
+              autoPlay
+              muted
+              loop
+              playsInline
+              aria-label="Daily Focus Dashboard 시연 영상"
+            />
+          </div>
         </div>
       </div>
     </section>

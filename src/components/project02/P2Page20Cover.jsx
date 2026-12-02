@@ -23,27 +23,32 @@ function P2Page20Cover() {
       <div className="p2-cover__layout">
         <div className="p2-cover__info">
           <div className="p2-cover__main">
-            <h1 id="p2-cover-title" className="p2-cover__title">
-              BYUL : <span className="p2-cover__title-accent">Fashion Object</span>
-            </h1>
-            <p className="p2-cover__subtitle">
-              Y2K 스트리트 감성의 모듈러 지갑 랜딩 페이지 디자인 및 바이브 코딩을 활용한 동적 UX 설계로
-              사용성 집중도 강화
-            </p>
-            <a
-              href="https://guswls0057.github.io/byul/"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="p2-cover__github-link"
-            >
-              <img
-                src="/images/project02/p2-icon-github.svg"
-                alt=""
-                aria-hidden="true"
-                className="p2-cover__github-icon"
-              />
-              <span>GitHub</span>
-            </a>
+            <div className="p2-cover__heading-group">
+              <h1 id="p2-cover-title" className="p2-cover__title">
+                BYUL : <span className="p2-cover__title-accent">Fashion Object</span>
+              </h1>
+              <p className="p2-cover__subtitle">
+                Y2K 스트리트 감성의 모듈러 지갑 랜딩 페이지 디자인 및 바이브 코딩을 활용한 동적 UX 설계로
+                사용성 집중도 강화
+              </p>
+            </div>
+
+            <div className="p2-cover__links">
+              <a
+                href="https://guswls0057.github.io/byul/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="p2-cover__github-link"
+              >
+                <img
+                  src="/images/project02/p2-icon-github.svg"
+                  alt=""
+                  aria-hidden="true"
+                  className="p2-cover__github-icon"
+                />
+                <span>GitHub</span>
+              </a>
+            </div>
           </div>
 
           <dl className="p2-cover__meta">
@@ -55,20 +60,22 @@ function P2Page20Cover() {
             ))}
           </dl>
         </div>
-      </div>
 
-      <div className="p2-cover__media">
-        <div className="p2-cover__glow" aria-hidden="true" />
-        <div className="p2-cover__video-frame">
-          <VideoPlayer
-            src="/videos/page20-byul-cover.mp4"
-            className="p2-cover__video"
-            autoPlay
-            muted
-            loop
-            playsInline
-            aria-label="BYUL 패션 오브제 랜딩 페이지 시연 영상"
-          />
+        <div className="p2-cover__media">
+          <div className="p2-cover__video-stage">
+            <div className="p2-cover__glow" aria-hidden="true" />
+            <div className="p2-cover__video-frame">
+              <VideoPlayer
+                src="/videos/page20-byul-cover.mp4"
+                className="p2-cover__video"
+                autoPlay
+                muted
+                loop
+                playsInline
+                aria-label="BYUL 패션 오브제 랜딩 페이지 시연 영상"
+              />
+            </div>
+          </div>
         </div>
       </div>
     </section>

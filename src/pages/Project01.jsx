@@ -28,9 +28,10 @@ function Project01() {
       <P1Page09Strategy />
 
       {/* =====================================================================
-          Part 2: Pages 10~14 (Wireframe, Design System, Components, Before/After, Responsive)
+          Part 2: Pages 10~14 (Wireframe 1·2, Design System, Components, Before/After, Responsive)
          ===================================================================== */}
-      <P1Page10Wireframe />
+      <P1Page10Wireframe part={1} />
+      <P1Page10Wireframe part={2} />
       <P1Page11DesignSystem />
       <P1Page12Components />
       <P1Page13BeforeAfter />

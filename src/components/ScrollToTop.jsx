@@ -13,26 +13,33 @@ function ScrollToTop() {
       window.history.scrollRestoration = 'manual';
     }
 
-    window.scrollTo(0, 0);
-    const rafId = window.requestAnimationFrame(() => {
-      window.scrollTo(0, 0);
-    });
-
     const handlePageShow = (event) => {
       if (event.persisted) {
-        window.scrollTo(0, 0);
+        window.scrollTo({ top: 0, left: 0, behavior: 'instant' });
       }
     };
 
     window.addEventListener('pageshow', handlePageShow);
     return () => {
-      window.cancelAnimationFrame(rafId);
       window.removeEventListener('pageshow', handlePageShow);
     };
   }, []);
 
   useLayoutEffect(() => {
-    window.scrollTo(0, 0);
+    const root = document.documentElement;
+    root.style.scrollSnapType = 'none';
+    window.scrollTo({ top: 0, left: 0, behavior: 'instant' });
+    root.scrollTop = 0;
+
+    const rafId = window.requestAnimationFrame(() => {
+      window.scrollTo({ top: 0, left: 0, behavior: 'instant' });
+      root.style.removeProperty('scroll-snap-type');
+    });
+
+    return () => {
+      window.cancelAnimationFrame(rafId);
+      root.style.removeProperty('scroll-snap-type');
+    };
   }, [pathname]);
 
   return null;

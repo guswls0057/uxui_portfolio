@@ -22,7 +22,43 @@ body {
   -moz-osx-font-smoothing: grayscale;
   word-break: keep-all;
   overflow-wrap: break-word;
-  overflow-x: hidden;
+  overflow-x: clip;
+}
+
+/* ==========================================================================
+   Full-Page Scroll Snap (Desktop: >= 1024px wide & >= 600px tall)
+   - 최상위 html에 적용해 window.scrollTo / ScrollToTop과 충돌 없이 동작
+   - 좁거나 낮은 화면에서는 스냅 해제 및 height: auto; min-height: 100vh 폴백
+   ========================================================================== */
+
+@media (min-width: 1024px) and (min-height: 600px) {
+  html {
+    scroll-snap-type: y mandatory;
+  }
+
+  .home-section,
+  .p1-section,
+  .p2-section,
+  .p3-section {
+    scroll-snap-align: start;
+    scroll-snap-stop: always;
+  }
+}
+
+@media (max-width: 1023px), (max-height: 599px) {
+  html {
+    scroll-snap-type: none;
+  }
+
+  .home-section,
+  .p1-section,
+  .p2-section,
+  .p3-section {
+    scroll-snap-align: none;
+    scroll-snap-stop: normal;
+    height: auto;
+    min-height: 100vh;
+  }
 }
 
 h1,

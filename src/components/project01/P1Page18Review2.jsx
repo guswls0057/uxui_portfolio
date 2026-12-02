@@ -17,7 +17,7 @@ function P1Page18Review2() {
 
       <P1SectionHeader subtitle="성과 회고" />
 
-      <div className="p1-review__grid p1-review2__grid">
+      <div className="p1-review__grid">
         <article className="p1-review__col">
           <h2 className="p1-review__title">도전한 것</h2>
           <p className="p1-review__text">
