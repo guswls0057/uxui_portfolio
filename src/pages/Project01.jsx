@@ -1,3 +1,4 @@
+import { useEffect, useRef } from 'react';
 import P1Page05Cover from '../components/project01/P1Page05Cover';
 import P1Page06Background from '../components/project01/P1Page06Background';
 import P1Page07PainPoint from '../components/project01/P1Page07PainPoint';
@@ -16,8 +17,39 @@ import P1Page19PromoVideo from '../components/project01/P1Page19PromoVideo';
 import './Project01.css';
 
 function Project01() {
+  const pageRef = useRef(null);
+
+  useEffect(() => {
+    const pageEl = pageRef.current;
+    if (!pageEl) return;
+
+    const vibeEl = pageEl.querySelector('#p1-vibe-coding');
+    if (!vibeEl) return;
+
+    if (!('IntersectionObserver' in window)) {
+      vibeEl.classList.add('is-visible');
+      return;
+    }
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          entry.target.classList.toggle('is-visible', entry.isIntersecting);
+        });
+      },
+      {
+        root: null,
+        threshold: 0.3,
+      }
+    );
+
+    observer.observe(vibeEl);
+
+    return () => observer.disconnect();
+  }, []);
+
   return (
-    <main className="p1-page">
+    <main ref={pageRef} className="p1-page">
       {/* =====================================================================
           Part 1: Pages 5~9 (Cover, Background, Pain Point, Persona, Strategy)
          ===================================================================== */}

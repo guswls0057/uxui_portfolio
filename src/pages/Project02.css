@@ -833,6 +833,49 @@
   position: relative;
   flex-shrink: 0;
   overflow: hidden;
+  opacity: 0;
+  transform: translateY(-160px) scale(0.85);
+  transition:
+    transform 0.15s ease,
+    opacity 0.15s ease;
+  transition-delay: 0s;
+  will-change: transform, opacity;
+}
+
+.p2-design__wallet:nth-child(odd) {
+  transform: translateY(-160px) rotate(-14deg) scale(0.85);
+}
+
+.p2-design__wallet:nth-child(even) {
+  transform: translateY(-160px) rotate(14deg) scale(0.85);
+}
+
+.p2-design.is-visible .p2-design__wallet {
+  opacity: 1;
+  transform: translateY(0) rotate(0deg) scale(1);
+  transition:
+    transform 0.75s cubic-bezier(0.34, 1.56, 0.64, 1),
+    opacity 0.45s ease;
+}
+
+.p2-design.is-visible .p2-design__wallet:nth-child(1) {
+  transition-delay: 0s;
+}
+
+.p2-design.is-visible .p2-design__wallet:nth-child(2) {
+  transition-delay: 0.11s;
+}
+
+.p2-design.is-visible .p2-design__wallet:nth-child(3) {
+  transition-delay: 0.22s;
+}
+
+.p2-design.is-visible .p2-design__wallet:nth-child(4) {
+  transition-delay: 0.33s;
+}
+
+.p2-design.is-visible .p2-design__wallet:nth-child(5) {
+  transition-delay: 0.44s;
 }
 
 .p2-design__wallet--pink {
@@ -1062,11 +1105,11 @@
   z-index: 2;
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  grid-template-rows: auto auto;
+  grid-template-rows: max-content max-content;
   align-content: center;
   column-gap: clamp(36px, min(22vw, calc(400 * var(--px))), 440px);
   row-gap: 230px;
-  align-items: stretch;
+  align-items: start;
   width: 100%;
   height: 100%;
   flex: 1;
@@ -1078,10 +1121,11 @@
   display: flex;
   flex-direction: column;
   justify-content: flex-start;
-  height: auto;
+  align-self: start;
+  height: fit-content;
   gap: clamp(8px, 1.3vh, 16px);
   min-height: 0;
-  padding: clamp(18px, 2.4vh, 28px) clamp(20px, calc(30 * var(--px)), 36px);
+  padding: clamp(18px, 2.4vh, 28px);
   border-radius: clamp(14px, calc(16 * var(--px)), 18px);
   background-color: var(--color-p2-glass-dark);
   -webkit-backdrop-filter: blur(18px);
@@ -1091,6 +1135,52 @@
     inset 0 1px 2px rgba(255, 255, 255, 0.55),
     inset 0 -1px 2px rgba(0, 0, 0, 0.04);
   color: var(--color-p2-black-500);
+  opacity: 0;
+  transition:
+    transform 0.15s ease,
+    opacity 0.15s ease;
+  transition-delay: 0s;
+  will-change: transform, opacity;
+}
+
+.p2-review__card:nth-child(1) {
+  transform: translate(-130px, -85px) scale(0.88);
+}
+
+.p2-review__card:nth-child(2) {
+  transform: translate(130px, -85px) scale(0.88);
+}
+
+.p2-review__card:nth-child(3) {
+  transform: translate(-130px, 85px) scale(0.88);
+}
+
+.p2-review__card:nth-child(4) {
+  transform: translate(130px, 85px) scale(0.88);
+}
+
+.p2-review.is-visible .p2-review__card {
+  opacity: 1;
+  transform: translate(0, 0) scale(1);
+  transition:
+    transform 0.75s cubic-bezier(0.22, 1.32, 0.36, 1),
+    opacity 0.5s ease;
+}
+
+.p2-review.is-visible .p2-review__card:nth-child(1) {
+  transition-delay: 0s;
+}
+
+.p2-review.is-visible .p2-review__card:nth-child(2) {
+  transition-delay: 0.07s;
+}
+
+.p2-review.is-visible .p2-review__card:nth-child(3) {
+  transition-delay: 0.14s;
+}
+
+.p2-review.is-visible .p2-review__card:nth-child(4) {
+  transition-delay: 0.21s;
 }
 
 .p2-review__card-header {
@@ -1354,8 +1444,18 @@
   .p2-design__wave-stage,
   .p2-design__wave-motion,
   .p2-design__wave-sheen,
-  .p2-design__wave-sheen::before {
+  .p2-design__wave-sheen::before,
+  .p2-design__wallet,
+  .p2-review__card {
     transition: none;
     animation: none;
+  }
+
+  .p2-design__wallet:nth-child(n),
+  .p2-review__card:nth-child(n) {
+    opacity: 1;
+    transform: none;
+    transition: none;
+    transition-delay: 0s;
   }
 }

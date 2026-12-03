@@ -1,11 +1,12 @@
 import P3EdgeGlow from './P3EdgeGlow';
 import P3SectionHeader from './P3SectionHeader';
 
-function P3Page31MainDesign() {
+function P3Page31MainDesign({ step = 0 }) {
   return (
     <section
       id="p3-design"
       className="p3-section p3-section--framed p3-design"
+      data-step={step}
       aria-label="메인 디자인"
     >
       <P3EdgeGlow />

@@ -60,6 +60,14 @@ function P1Page15VibeCoding() {
                 </h2>
                 <p className="p1-vibe__card-desc">{card.description}</p>
               </div>
+
+              <div className="p1-vibe__scroll-rod" aria-hidden="true">
+                <img
+                  src="/images/project01/p1-11-scroll-card.png"
+                  alt=""
+                  className="p1-vibe__scroll-img"
+                />
+              </div>
             </article>
           ))}
         </div>
