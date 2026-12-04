@@ -30,7 +30,7 @@ function P2Page25Result() {
       className="p2-section p2-result"
       aria-label="성과 회고 - 기술 성과 및 기대 효과"
     >
-      <P2SectionHeader subtitle="성과 회고" variant="default" />
+      <P2SectionHeader subtitle="성과 회고" variant="default" pageNumber="24" />
 
       <div className="p2-result__inner">
         <article className="p2-result__card p2-result__card--tech">

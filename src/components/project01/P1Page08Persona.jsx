@@ -7,7 +7,7 @@ function P1Page08Persona() {
       className="p1-section p1-persona"
       aria-labelledby="p1-persona-title"
     >
-      <P1SectionHeader subtitle="타겟 페르소나" />
+      <P1SectionHeader subtitle="타겟 페르소나" pageNumber="07" />
 
       <div className="p1-persona__inner">
         <div className="p1-persona__intro">

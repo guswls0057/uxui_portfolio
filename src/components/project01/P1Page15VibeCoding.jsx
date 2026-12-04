@@ -35,7 +35,7 @@ function P1Page15VibeCoding() {
         />
       </div>
 
-      <P1SectionHeader subtitle="마크업 및 바이브코딩 구현" />
+      <P1SectionHeader subtitle="마크업 및 바이브코딩 구현" pageNumber="14" />
 
       <div className="p1-vibe__inner">
         <div className="p1-vibe__cards">

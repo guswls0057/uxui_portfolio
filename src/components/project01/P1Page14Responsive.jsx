@@ -28,7 +28,7 @@ function P1Page14Responsive() {
       className="p1-section p1-responsive"
       aria-label="반응형 웹 Mobile / Tablet / Desktop"
     >
-      <P1SectionHeader subtitle="반응형 웹" />
+      <P1SectionHeader subtitle="반응형 웹" pageNumber="13" />
 
       <div className="p1-responsive__top-pill">
         <span className="p1-pill-badge p1-pill-badge--wide">Responsive web</span>

@@ -34,7 +34,7 @@ function P1Page07PainPoint() {
       className="p1-section p1-pain"
       aria-labelledby="p1-pain-title"
     >
-      <P1SectionHeader subtitle="프로젝트 문제 정의" />
+      <P1SectionHeader subtitle="프로젝트 문제 정의" pageNumber="06" />
 
       <div className="p1-pain__inner">
         <div className="p1-pain__intro">

@@ -10,7 +10,7 @@ function P3Page31MainDesign({ step = 0 }) {
       aria-label="메인 디자인"
     >
       <P3EdgeGlow />
-      <P3SectionHeader subtitle="메인 디자인" />
+      <P3SectionHeader subtitle="메인 디자인" pageNumber="30" />
 
       <div className="p3-design__canvas">
         <div className="p3-design__mockup-main">

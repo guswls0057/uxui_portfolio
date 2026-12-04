@@ -7,7 +7,7 @@ function P2Page24Responsive() {
       className="p2-section p2-responsive"
       aria-label="반응형 웹"
     >
-      <P2SectionHeader subtitle="반응형 웹" variant="default" />
+      <P2SectionHeader subtitle="반응형 웹" variant="default" pageNumber="23" />
 
       <div className="p2-responsive__inner">
         <div className="p2-responsive__grid">

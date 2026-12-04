@@ -32,7 +32,7 @@ function P1Page13BeforeAfter() {
       className="p1-section p1-ba"
       aria-label="완성된 디자인 Before / After 비교"
     >
-      <P1SectionHeader subtitle="완성된 디자인" />
+      <P1SectionHeader subtitle="완성된 디자인" pageNumber="12" />
 
       <div className="p1-ba__top-pill">
         <span className="p1-pill-badge p1-pill-badge--wide">Main page</span>

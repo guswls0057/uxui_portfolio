@@ -7,7 +7,7 @@ function P1Page12Components() {
       className="p1-section p1-comp"
       aria-label="컴포넌트"
     >
-      <P1SectionHeader subtitle="컴포넌트" />
+      <P1SectionHeader subtitle="컴포넌트" pageNumber="11" />
 
       <div className="p1-comp__layout">
         {/* Left Main Showcase: 인기/추천도서 캐러셀 */}

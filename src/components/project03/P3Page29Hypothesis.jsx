@@ -19,7 +19,7 @@ function P3Page29Hypothesis() {
       aria-labelledby="p3-hypothesis-title"
     >
       <P3EdgeGlow />
-      <P3SectionHeader subtitle="핵심 UX 가설" />
+      <P3SectionHeader subtitle="핵심 UX 가설" pageNumber="28" />
 
       <div className="p3-hypothesis__inner">
         <div className="p3-hypothesis__intro">

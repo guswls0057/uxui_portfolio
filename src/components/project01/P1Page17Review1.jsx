@@ -20,7 +20,7 @@ function P1Page17Review1() {
         />
       </div>
 
-      <P1SectionHeader subtitle="성과 회고" />
+      <P1SectionHeader subtitle="성과 회고" pageNumber="16" />
 
       <div className="p1-review__grid">
         <article className="p1-review__col">

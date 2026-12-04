@@ -252,6 +252,12 @@ function Home() {
             onBlur={() => setActiveIndex((prev) => (prev === '02' ? null : prev))}
             onMouseDown={() => setActiveIndex('02')}
           >
+            <span className="home-index__project-meta">
+              <span className="home-index__project-pages">19p - 25p</span>
+              <span className="home-index__project-arrow" aria-hidden="true">
+                →
+              </span>
+            </span>
             <span className="home-index__project-code">PROJECT - 02</span>
             <span className="home-index__project-name">
               마이크로 인터랙션 기반 몰입형 웹사이트
@@ -278,6 +284,12 @@ function Home() {
             onBlur={() => setActiveIndex((prev) => (prev === '01' ? null : prev))}
             onMouseDown={() => setActiveIndex('01')}
           >
+            <span className="home-index__project-meta">
+              <span className="home-index__project-pages">04p - 18p</span>
+              <span className="home-index__project-arrow" aria-hidden="true">
+                →
+              </span>
+            </span>
             <span className="home-index__project-code">PROJECT - 01</span>
             <span className="home-index__project-name">
               수원시 도서관 UX/UI 웹 접근성 개선
@@ -316,6 +328,12 @@ function Home() {
             onBlur={() => setActiveIndex((prev) => (prev === '03' ? null : prev))}
             onMouseDown={() => setActiveIndex('03')}
           >
+            <span className="home-index__project-meta">
+              <span className="home-index__project-pages">26p - 31p</span>
+              <span className="home-index__project-arrow" aria-hidden="true">
+                →
+              </span>
+            </span>
             <span className="home-index__project-code">PROJECT - 03</span>
             <span className="home-index__project-name">사용자 맞춤 AI 대시보드</span>
           </Link>
@@ -351,10 +369,10 @@ function Home() {
           />
         </div>
         <div className="home-contact__content">
-          <h2 className="home-contact__heading">Contact</h2>
+          <h2 className="home-contact__heading">Thank you for watching</h2>
           <div className="home-contact__message">
-            <p>사용자가 어떤 환경에 있든</p>
-            <p>소외되지 않는 웹을 디자인하겠습니다.</p>
+            <p>감각적인 화면과 편리한 동선을 함께 고민하며,</p>
+            <p>실제 구현까지 완성하겠습니다.</p>
           </div>
           <div className="home-contact__info">
             <p className="home-contact__info-title">Contact Info:</p>

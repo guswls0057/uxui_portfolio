@@ -15,7 +15,7 @@ function P2Page21Background() {
         />
       </div>
 
-      <P2SectionHeader subtitle="프로젝트 배경 및 목표" variant="dark" />
+      <P2SectionHeader subtitle="프로젝트 배경 및 목표" variant="dark" pageNumber="20" />
 
       <div className="p2-bg__inner">
         <h2 id="p2-bg-title" className="p2-bg__quote">

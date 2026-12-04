@@ -20,7 +20,7 @@ function P3Page32Review() {
       aria-label="성과 회고"
     >
       <P3MeshBackdrop variant="review" />
-      <P3SectionHeader subtitle="성과 회고" variant="review" />
+      <P3SectionHeader subtitle="성과 회고" variant="review" pageNumber="31" />
 
       <div className="p3-review__inner">
         <article className="p3-glass p3-review__card">

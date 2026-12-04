@@ -43,7 +43,7 @@ function P1Page09Strategy() {
       className="p1-section p1-strategy"
       aria-labelledby="p1-strategy-title"
     >
-      <P1SectionHeader subtitle="핵심 기능 명세 및 UI/UX 전략" />
+      <P1SectionHeader subtitle="핵심 기능 명세 및 UI/UX 전략" pageNumber="08" />
 
       <div className="p1-strategy__inner">
         <h2 id="p1-strategy-title" className="p1-strategy__heading">

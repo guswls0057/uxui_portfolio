@@ -38,7 +38,7 @@ function P2Page22Interaction() {
       className="p2-section p2-interaction"
       aria-labelledby="p2-interaction-title"
     >
-      <P2SectionHeader subtitle="UX 전략 및 인터랙션 설계" variant="default" />
+      <P2SectionHeader subtitle="UX 전략 및 인터랙션 설계" variant="default" pageNumber="21" />
 
       <div className="p2-interaction__inner">
         <h2 id="p2-interaction-title" className="p2-interaction__title">

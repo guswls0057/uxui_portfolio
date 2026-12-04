@@ -1,3 +1,4 @@
+import P1SectionHeader from './P1SectionHeader';
 import VideoPlayer from '../VideoPlayer';
 
 function P1Page19PromoVideo() {
@@ -7,6 +8,8 @@ function P1Page19PromoVideo() {
       className="p1-section p1-promo"
       aria-labelledby="p1-promo-title"
     >
+      <P1SectionHeader eyebrow="" pageNumber="18" />
+
       <div className="p1-promo__inner">
         <h2 id="p1-promo-title" className="p1-promo__title">
           수원시 도서관 사업소 홍보 영상

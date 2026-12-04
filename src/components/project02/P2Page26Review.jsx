@@ -42,7 +42,7 @@ function P2Page26Review() {
       className="p2-section p2-review"
       aria-label="성과 회고 - 상세 회고"
     >
-      <P2SectionHeader subtitle="성과 회고" variant="default" />
+      <P2SectionHeader subtitle="성과 회고" variant="default" pageNumber="25" />
 
       <div className="p2-review__animals" aria-hidden="true">
         <img

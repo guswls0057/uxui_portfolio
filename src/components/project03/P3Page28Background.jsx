@@ -20,7 +20,7 @@ function P3Page28Background() {
       aria-labelledby="p3-bg-title"
     >
       <P3EdgeGlow />
-      <P3SectionHeader subtitle="프로젝트 배경 및 목표" />
+      <P3SectionHeader subtitle="프로젝트 배경 및 목표" pageNumber="27" />
 
       <div className="p3-bg__inner">
         <div className="p3-bg__quote-row">

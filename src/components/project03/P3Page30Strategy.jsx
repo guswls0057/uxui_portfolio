@@ -59,7 +59,7 @@ function P3Page30Strategy() {
       aria-labelledby="p3-strategy-title"
     >
       <P3EdgeGlow />
-      <P3SectionHeader subtitle="UX 전략 및 인터랙션 설계" />
+      <P3SectionHeader subtitle="UX 전략 및 인터랙션 설계" pageNumber="29" />
 
       <div className="p3-strategy__inner">
         <div className="p3-strategy__intro">

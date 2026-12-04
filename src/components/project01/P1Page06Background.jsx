@@ -15,7 +15,7 @@ function P1Page06Background() {
         />
       </div>
 
-      <P1SectionHeader subtitle="프로젝트 배경" />
+      <P1SectionHeader subtitle="프로젝트 배경" pageNumber="05" />
 
       <div className="p1-background__content">
         <h2 id="p1-background-title" className="p1-background__title">

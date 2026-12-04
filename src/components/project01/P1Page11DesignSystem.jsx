@@ -83,7 +83,7 @@ function P1Page11DesignSystem() {
       className="p1-section p1-ds"
       aria-label="디자인 시스템"
     >
-      <P1SectionHeader subtitle="디자인 시스템" />
+      <P1SectionHeader subtitle="디자인 시스템" pageNumber="10" />
 
       <div className="p1-ds__grid">
         {/* Column 1: COLOR */}

@@ -62,7 +62,7 @@ function P1Page10Wireframe({ part = 1 }) {
       className={`p1-section p1-wireframe p1-wireframe--part-${part}`}
       aria-label={config.ariaLabel}
     >
-      <P1SectionHeader subtitle="와이어프레임" />
+      <P1SectionHeader subtitle="와이어프레임" pageNumber="09" />
 
       <div className="p1-wireframe__inner">
         <div className="p1-wireframe__aside">

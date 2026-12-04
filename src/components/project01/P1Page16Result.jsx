@@ -12,7 +12,7 @@ function P1Page16Result() {
       className="p1-section p1-result"
       aria-label="성과 회고 — 정량적 기술 성과 및 UX 기대 효과"
     >
-      <P1SectionHeader subtitle="성과 회고" />
+      <P1SectionHeader subtitle="성과 회고" pageNumber="15" />
 
       <div className="p1-result__layout">
         <div className="p1-result__left">
